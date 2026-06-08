@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forgot Password</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="forgot-flow-page">
+    <div class="login-container forgot-flow-card">
+        <h2>Forgot Password</h2>
+
+        <p class="reset-note">
+            SHA-256 is one-way hashing, so your original password cannot be restored.
+            You can only reset by creating a new password hash.
+        </p>
+
+        {% with messages = get_flashed_messages() %}
+          {% if messages %}
+            {% for message in messages %}
+              <div class="error-msg">{{ message }}</div>
+            {% endfor %}
+          {% endif %}
+        {% endwith %}
+
+        <form method="POST">
+            <div class="form-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" placeholder="Enter your username" required>
+            </div>
+
+            <button type="submit">Continue</button>
+        </form>
+
+        <div class="links forgot-links">
+            <a class="back-link" href="/">Back to Login</a>
+        </div>
+    </div>
+</body>
+</html>

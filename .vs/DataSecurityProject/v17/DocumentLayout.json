@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\amina\\OneDrive - ac.sce.ac.il\\\u05E9\u05D5\u05DC\u05D7\u05DF \u05D4\u05E2\u05D1\u05D5\u05D3\u05D4\\DataSecurityProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\amina\\OneDrive - ac.sce.ac.il\\\u05E9\u05D5\u05DC\u05D7\u05DF \u05D4\u05E2\u05D1\u05D5\u05D3\u05D4\\DataSecurityProject\\templates\\signup.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:templates\\signup.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\amina\\OneDrive - ac.sce.ac.il\\\u05E9\u05D5\u05DC\u05D7\u05DF \u05D4\u05E2\u05D1\u05D5\u05D3\u05D4\\DataSecurityProject\\database.db||{25834150-CD7E-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:database.db||{25834150-CD7E-11D0-92DF-00A0C9138C45}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "database.db",
+              "DocumentMoniker": "C:\\Users\\amina\\OneDrive - ac.sce.ac.il\\\u05E9\u05D5\u05DC\u05D7\u05DF \u05D4\u05E2\u05D1\u05D5\u05D3\u05D4\\DataSecurityProject\\database.db",
+              "RelativeDocumentMoniker": "database.db",
+              "ToolTip": "C:\\Users\\amina\\OneDrive - ac.sce.ac.il\\\u05E9\u05D5\u05DC\u05D7\u05DF \u05D4\u05E2\u05D1\u05D5\u05D3\u05D4\\DataSecurityProject\\database.db",
+              "RelativeToolTip": "database.db",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAN5SURBVFhH7ZddTFtVHMB/mJZSDGtZ2QZoByMbk304pgO06AbqSKaZyaLJojgz5cGY6BKFpmHRzMUoTpy\u002B\u002BeCrT4tfMS4sMUGSiclGVT4CLchMOyEp4SsNpS1t77nXB5Csp0Av6wgv/pLz8j///zm/c/85N/fCZqJpWpYcA2h1OX2glcpxfWT5FZVT7e3tffLMSqwi0KJd/PBjOayLC\u002B\u002Bfx2w2B0PhhXo9EvfJgXvB2dearHn353Q5nc5KeU5mQwQKi4p1S2yIAOuQ2DABdEpsqAA6JNZ9Czy3buMbC2DKNnKs5hBGgyFp/ovLnxIMBpNidxBsu/RZvhxModXVosXj8eURiUS06dmgFo/HtWtdN7RvO7q0b652arfHA1o4HNHGA5NJ\u002BauNVleLJu\u002BlqwW/uge53tNPZ/cfzIfDCCEQQtDTO8TVzm5\u002B6e5hcnpWLtNFWoGJqVnCkQiqEITCEYQqUJcEFuIxYrEYqirwjvrkUl2kFbDlb2GbzYoiBEIoFBbYeL7hSaoOVSCURRGzycTBit1yqS7SChgNBvaW7Vw\u002BddEOG0aDgVJ78XIrthVY2Wq1yKW6SCsQjizwm7sfIQSqKhjw/IV31Ie7bxBVLLZj5JafoZFRuVQX6QWiUULzYVR18bRzoXncfYMMjfyNWIqpqmBqZtWrtyZpBbbb8tlfXkaOycQue/FiKxQFVQisljzsDxSSm5PDvvIybvb2Mx6YkJdYk7QCAAcrdnPqRD2OqkosW/KWe//4ow/TUFdL44sn8f0zxtdXvuPzL78CIBKJysusSPJrTAeHDzyEb2wcTdUo2rGdH679zM3fexFCQUkkiEWjXGhrZ2pyCte75yixPygvkYSuJ3AnJfZi6hzV1D9RA8AN95\u002BEQiGyjUZePf0Cjx05jM/vZ25uDo93WC5PYd0CMk2Np1GUBDWPVOKoPkLTmZfJt1go31PGiYZn5PQUMha48v2PKIkE3uERpmdm8HiHmQgEGOgf4KeODjk9hYwFTNlGRCLB4JCHt5tdXPzoE4SSQFEUcs25cnoKGQu8/spLuN45x/Gnji1tnOCD987T6mzm6fo6OT2FjAUKbFup2LuHo7UOjtY6OHumkQP791FTXSWnrkjGAv9RWrKTt958g5PPPStPrck9E7hb/hfYdIFVvoqbfZB1lz\u002Bna6H52y5d3iVHN5V/AfK3tNgdnL6eAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-05-10T13:11:52.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "signup.html",
+              "DocumentMoniker": "C:\\Users\\amina\\OneDrive - ac.sce.ac.il\\\u05E9\u05D5\u05DC\u05D7\u05DF \u05D4\u05E2\u05D1\u05D5\u05D3\u05D4\\DataSecurityProject\\templates\\signup.html",
+              "RelativeDocumentMoniker": "templates\\signup.html",
+              "ToolTip": "C:\\Users\\amina\\OneDrive - ac.sce.ac.il\\\u05E9\u05D5\u05DC\u05D7\u05DF \u05D4\u05E2\u05D1\u05D5\u05D3\u05D4\\DataSecurityProject\\templates\\signup.html",
+              "RelativeToolTip": "templates\\signup.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-05-10T12:47:03.964Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

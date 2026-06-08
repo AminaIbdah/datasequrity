@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Reset Link</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="forgot-flow-page">
+    <div class="login-container forgot-flow-card">
+        <h2>Password Reset Link</h2>
+        <p class="reset-note">
+            SHA-256 is one-way hashing, so the old password cannot be restored.
+            Use the link below to create a new password.
+        </p>
+
+        <div class="links forgot-links">
+            {% set reset_url = url_for('reset_password', username=username, _external=True) %}
+            <p class="link-title"><b>Password reset link:</b></p>
+            <a class="reset-url-link" href="{{ reset_url }}">{{ reset_url }}</a>
+            <br><br>
+            <a class="back-link" href="/">Back to Login</a>
+        </div>
+    </div>
+</body>
+</html>

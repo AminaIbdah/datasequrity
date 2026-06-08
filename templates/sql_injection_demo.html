@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SQL Injection Mitigation Demo</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body class="demo-page">
+    <div class="login-container demo-container">
+        <h2>SQL Injection Mitigation</h2>
+
+        <form method="POST" class="demo-form">
+            <div class="form-group">
+                <label for="username">Username Input</label>
+                <input type="text" id="username" name="username" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password Input</label>
+                <input type="text" id="password" name="password" required>
+            </div>
+
+            <button type="submit">Run Demo</button>
+        </form>
+
+        {% if query_used %}
+            <div class="dashboard-panel query-panel">
+                <h3>Security Action</h3>
+                <p class="query-box">
+                    <code>{{ query_used }}</code>
+                </p>
+            </div>
+        {% endif %}
+
+        {% if blocked_attempt %}
+            <div class="success-msg result-msg">
+                <b>Result:</b> SQL Injection was successfully blocked.
+                The dangerous input was not executed as SQL, and the database was not attacked.
+            </div>
+        {% elif normal_result %}
+            <div class="success-msg result-msg">
+                <b>Result:</b> Secure login succeeded as
+                <b>{{ normal_result.username }}</b>
+                with role <b>{{ normal_result.role }}</b>.
+                The query used parameters, so SQL Injection was not possible.
+            </div>
+        {% elif query_used %}
+            <div class="error-msg result-msg">
+                <b>Result:</b> Login failed. SQL Injection did not work.
+            </div>
+        {% endif %}
+
+        <div class="links demo-links">
+            <a href="{{ url_for('login') }}">Back to Secure Login</a>
+        </div>
+    </div>
+</body>
+</html>

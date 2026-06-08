@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="user-page">
+    <div class="login-container user-container">
+        <h2>User Dashboard</h2>
+
+        <div class="success-msg"><b>Access Level: STANDARD USER AUTHORIZED</b><br>Welcome, <b>{{ username }}</b>.</div>
+
+        <p class="dashboard-note">
+            You can only view your own data. Secure login uses parameterized queries and SHA-256 hashes.
+        </p>
+
+        <div class="dashboard-panel user-data-panel">
+            <h3>Your Personal Data</h3>
+            <ul class="user-data-list">
+                <li><b>ID:</b> {{ user.id }}</li>
+                <li><b>Username:</b> {{ user.username }}</li>
+                <li><b>Role:</b> {{ user.role }}</li>
+                <li><b>First Name:</b> {{ user.first_name }}</li>
+                <li><b>Last Name:</b> {{ user.last_name }}</li>
+                <li><b>Israeli ID:</b> {{ user.israeli_id }}</li>
+                <li><b>Credit Card Number:</b> {{ user.credit_card_number }}</li>
+                <li><b>Valid Date:</b> {{ user.valid_date }}</li>
+                <li><b>CVC:</b> {{ user.cvc }}</li>
+            </ul>
+        </div>
+
+        <form action="/logout">
+            <button type="submit" class="secondary">Log Out / End Session</button>
+        </form>
+    </div>
+</body>
+</html>

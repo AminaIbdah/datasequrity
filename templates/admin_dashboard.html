@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body class="admin-page">
+    <div class="login-container admin-container">
+        <h2>Admin Dashboard</h2>
+
+        {% with messages = get_flashed_messages() %}
+            {% if messages %}
+                {% for message in messages %}
+                    <div class="success-msg">{{ message }}</div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+
+        <div class="success-msg">
+            <b>Access Level: ADMIN AUTHORIZED</b><br>
+            Welcome, <b>{{ username }}</b>.
+        </div>
+
+        {% if attack_demo_message %}
+            <div class="success-msg">
+                <b>SQL Injection Demo Result:</b><br>
+                {{ attack_demo_message }}
+            </div>
+        {% endif %}
+
+        {% if last_sql_query %}
+            <div class="dashboard-panel query-panel">
+                <h3>Executed Vulnerable SQL Query</h3>
+                <p class="query-box">
+                    <code>{{ last_sql_query }}</code>
+                </p>
+            </div>
+        {% endif %}
+
+        <p class="dashboard-note">
+            As admin, you can view all users and all stored data,
+            including credit card fields, for the classwork demonstration.
+        </p>
+
+        <div class="dashboard-panel admin-table-panel">
+            <h3>All Users Data</h3>
+
+            <div class="table-wrap">
+                <table class="users-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Username</th>
+                            <th>Role</th>
+                            <th>First Name</th>
+                            <th>Last Name</th>
+                            <th>Israeli ID</th>
+                            <th>Credit Card Number</th>
+                            <th>Valid Date</th>
+                            <th>CVC</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        {% for user in users %}
+                            <tr>
+                                <td>{{ user.id }}</td>
+                                <td>{{ user.username }}</td>
+                                <td>{{ user.role }}</td>
+                                <td>{{ user.first_name }}</td>
+                                <td>{{ user.last_name }}</td>
+                                <td>{{ user.israeli_id }}</td>
+                                <td>{{ user.credit_card_number }}</td>
+                                <td>{{ user.valid_date }}</td>
+                                <td>{{ user.cvc }}</td>
+                            </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="action-buttons">
+            <form action="{{ url_for('signup') }}" method="GET">
+                <button type="submit">Add Username / Create User</button>
+            </form>
+
+            <form action="{{ url_for('sql_injection_demo') }}" method="GET">
+                <button type="submit" class="secondary">Back to SQL Injection Mitigation</button>
+            </form>
+
+            <form action="{{ url_for('logout') }}" method="GET">
+                <button type="submit" class="danger">Log Out / End Session</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
